@@ -27,8 +27,10 @@ before the weekend starts.
 python3 main.py
 ```
 
-This writes the line to `/output/entry.txt` (or to `$OUTPUT_DIR/entry.txt`
+This writes the line to `/output/entry.txt` (or to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 when that variable is set, falling back to `out/entry.txt` locally).
+`main.py` validates the line first — 61 characters, inside the
+1–100 character gate — so a bad entry fails loudly instead of shipping.
 
 ## License
 
